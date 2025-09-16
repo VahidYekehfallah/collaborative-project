@@ -1,0 +1,43 @@
+---
+title: "COL-1-MARKDOWN"
+author: "Vahid"
+date: "2025-09-16"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Teamwork Agreement <!--Header-->
+
+Welcome to our project! This document describes how we will colaborate.
+
+## Roles <!--Header-->
+- **Project Manager**: keeps track of deadlines
+- *Coder*: writes and reviews code
+- **writer**: @Vahid documents progress in Markdown
+- **Presenter**: prepares slides
+
+## Communication <!--Header-->
+We will meet weekly on Slack. Please responsd withing 10 hours.
+[Join our Slack Channel](https://salck.com)
+
+> *Reminder* Respect each other's time and ideas. <!--Blockquote-->
+
+## Coding Standards
+```r{}
+# Example R code block
+summary(cars)
+```
+First header | Second Header
+-------- |-------
+content cell 1 | content cell 2
+content column 1| content column 2
+
+## emoji
+GitHub supports emoji!
+
+:smile:
+:rocket:
+
